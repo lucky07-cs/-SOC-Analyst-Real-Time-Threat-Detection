@@ -1,4 +1,4 @@
-# SOC Analyst – Real-Time Threat Detection & Security Monitoring
+# SOC Analyst – Real-Time Threat Detection & Security Monitoring lab
 
 A hands-on Security Operations Center (SOC) lab built using Wazuh SIEM to monitor security events, detect suspicious activities, and investigate potential threats.
 
