@@ -68,3 +68,17 @@ Explored MITRE ATT&CK mappings associated with detected security events.
 ## Disclaimer
 
 This project was developed as a personal hands-on cybersecurity learning lab in a controlled environment.
+
+## Screenshots
+
+### 1. Threat Hunting – Authentication Failed
+![Threat Hunting](01_Threat_Hunting_Authentication_Failed.png)
+
+### 2. File Integrity Monitoring (FIM)
+![FIM](02_FIM_File_Integrity_Changed.png)
+
+### 3. Windows Agent Details
+![Windows Agent](03A_Windows_Agent_Details.png)
+
+### 4. Windows Authentication Failure
+![Windows Authentication](03B_Windows_Authentication_Failure.png)
